@@ -1,4 +1,4 @@
-# Survey ： Game motivation survey(By Yuchen hou)
+# Survey ： Game motivation survey(By Junxian Huang)
 ## survey :
 * This is not our original survey, it is used to analyze players' motivations. We felt it was necessary to analyze the gaming motivations of our target group, so we used this survey (for our target group rather than its original test group) to run a series of analyses.
 * For the purpose of comparison, I asked participants to answer "How much time they usually play games in a week" before conducting the survey to classify them. Although the survey asked "How many days in a week they usually play games for half an hour or more", considering the particularity of our target group (students in school are likely to focus their time on playing games on weekends. Especially for semi-boarding students), I used the former question to judge the fit of survey participants with our goals
