@@ -64,4 +64,22 @@ Gamers with high Immersion scores want games with interesting narratives, charac
 1. Online video game addiction: identification of addicted adolescent gamers
 [Antonius J. Van Rooij](https://onlinelibrary.wiley.com/authored-by/Van+Rooij/Antonius+J.), [Tim M. Schoenmakers](https://onlinelibrary.wiley.com/authored-by/Schoenmakers/Tim+M.), [Ad A. Vermulst](https://onlinelibrary.wiley.com/authored-by/Vermulst/Ad+A.), [Regina J.J.M. Van Den Eijnden](https://onlinelibrary.wiley.com/authored-by/Van+Den+Eijnden/Regina+J.J.M.), [Dike Van De Mheen](https://onlinelibrary.wiley.com/authored-by/Van+De+Mheen/Dike)
 First published: 15 September 2010 https://doi.org/10.1111/j.1360-0443.2010.03104.xCitations: [351](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1360-0443.2010.03104.x?sid=vendor%3Adatabase#citedby-section)
-> According to the paper, the spending time playing games is a direct indication that teenagers have a certain level of gaming addiction.
+> According to the paper, the spending time playing games is a direct indication that teenagers have a certain level of gaming addiction.Therefore, the comparison of this survey can draw the difference of game motivation caused by the difference of game addiction degree, and then draw the conclusion related to the solution.(point 1)
+2. Game Addiction from Psychosocial  Health Perspective.
+Jeong, E. J., Kim, D. J., & Lee, D. M. (2015). Proceedings of the 17th International Conference on Electronic Commerce 2015, 1–9. https://doi.org/10.1145/2781562.2781587
+> The data difference of the target group on (point 2) can be explained by this paper. Adolescents who are addicted to games to some extent have a stronger competitive mentality, which is a manifestation of aggression.Aggression is s strong determinant on game addiction among psychosocial factors.This partly explains point 1.In the course of our research, we found that many teenagers use gaming as one of the main ways to socialize. Unlike girls, boys' friendships are often associated with "competition," according to adolescent psychoanalysis. Thus, this could explain why there was a higher proportion of boys in the group with high average addiction in the sample.
+3.  Online game addiction among adolescents: Motivation and prevention factors.
+Xu, Z., Turel, O., & Yuan, Y. (2012). European Journal of Information Systems, 
+21(3), 321–340. https://doi.org/10.1057/ejis.2011.56
+> According to this article, point 3 is well explained. Because one of the main factors that promote game addiction is escapism, the target group of game addiction will pay more attention to the immersion in games to a certain extent.point 6 is a little different from the conclusion of the paper,Because there is a certain level of gaming addiction that is supposed to transfer the social needs of real life to gaming, but our test results contradict that. So,we designed a survey to explore these questions.
+4. Directing Technology Addiction Research in Information Systems: Part I. Understanding Behavioral Addictions
+Authors: Alexander Serenko, Ofir Ture
+[the DATABASE for Advances in Information Systems](https://dl.acm.org/toc/sigmis/2020/51/3)[Volume 51](https://dl.acm.org/toc/sigmis/2020/51/3)[Issue 3](https://dl.acm.org/toc/sigmis/2020/51/3)August 2020pp 81–96
+https://doi.org/10.1145/3410977.3410982
+> point 5 is quiet interesting.The physiological cause of game addiction is that video games rapidly activate the dopaminergic reward pathway, promote the increase of the activation threshold of the dopaminergic reward pathway, and then produce physiological dependence.Difficult games make this process much less efficient.
+
+## conclusion
+1. Game duration is an intuitive reflection of users' game addiction degree. We will use activity traces to track players' game duration. At the same time, we will use Self-as-other comparison to achieve targeted reminders, so as to meet the differences in individual needs of target groups in different situations.
+2. Aggression is the motivation and manifestation of game addiction. We will use the relevant content of context awearness to detect user aggression and incorporate it into the calculation of potential degree of game addiction along with game duration. However, reducing users' competitive desire can effectively curb their game addiction, and the method remains to be researched.
+3. survey:game and peers 
+4. ‘Social’ recommendations will be used to recommend users to play difficult games.This is where we take advantage of our users' competitive desire to encourage them to play more difficult games, thereby reducing their addiction
