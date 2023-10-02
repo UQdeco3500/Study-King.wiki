@@ -1,0 +1,40 @@
+# introduction
+Video game addiction among teenagers has been steadily rising since the coronavirus epidemic began last year. Even before the pandemic, the issue of how long teenagers play video games has been a widespread concern among educators.In 2020, at least 70 percent of children under the age of 18 will play video games. With limited outdoor activities, teens use games as a way to pass time to combat loneliness and isolation.
+
+From a physiological point of view, research related to behavioral addiction demonstrates that gaming addiction is similar to other behavioral addictions.In essence, they overactivate the brain's reward center and become dependent on its release of dopamine, leading to uncontrollable cravings for action.Excessive gaming not only leads to addiction, but also keeps the adolescent nervous system in a constant state of overstimulation and hyperactivity. In this state, the body produces more of the stress hormone cortisol. Thus, adolescent video game addiction can actually alter the brain over time.
+
+There have been related papers showing that young people with gaming disorder have smaller gray and white matter volumes, which are associated with poor decision making, poor impulse control, and poor emotion regulation. In addition, adolescents who are addicted to pathological video games are more likely to develop substance abuse disorders, because adolescent video game addiction primes the brain for other types of addictions.
+
+Therefore, the prevention of game addiction in adolescents is quite important ,this is also the main reason why we chose this domain.
+
+In 2018, the World Health Organization (WHO) acknowledged the severity of video game addiction among adolescents, classifying gaming disorder as a diagnosable mental health condition. As a result, the disease is listed in the 11th edition of the WHO International Classification of Diseases, which lists three main diagnostic criteria for gaming disorder:
+1. Unable to control the urge to play video games
+2. Games feel more important than any other activity
+3. Continue to play video games despite the negative impact this behavior can have on relationships, academic performance, and/or work.
+
+However, there are other criteria for determining teens' Internet addiction. According to the American Psychological Association (APA), teens need to experience at least five of the nine criteria over a 12-month period to be classified as Internet gaming disorder.
+
+It can be seen that the particularity of game addiction makes it difficult to be judged, which contains too many subjective factors. When the person has the possibility of hiding the truth, and when his game addiction is too high and his symptoms are obvious, it is obviously ineffective to use means to control it. Age and the particularity of adolescents lead to the current main prevention methods only to set time limits according to age or hard management by parents. However, many examples and parts of the paper [5] can prove that these methods cannot guarantee to solve this problem. Therefore, we will sort out part of the literature in this paper and propose the feasibility of a new processing method: the third-party platform of linked accounts
+
+# paper research
+### Measure the level of gaming addiction
+In several referenced papers, it is mentioned that game addiction needs to be measured by specific degree, and most teenagers who play video games for a long time have a certain degree of game addiction.It is worth mentioning that there is another perspective in the paper(Subjective well-being and its impact on online game addiction ):"Online games usually have neutral effects, and the degree of addiction should be measured not only by the investment of time or money, but also by the impact on the individual's physical and mental health; Moreover, the key factor is whether these effects are mainly positive or negative."
+
+However, according to our interviews and surveys and related research, the target group is more likely to give correct information about the duration of gaming than the negative effects, which they often try to hide.Therefore, in the survey and interview, we will have to use the duration of games to conduct a general group study, which is the main basis for judging game addiction but cannot be precise. So, in our software we're going to use contents ralated to "private" "collaboration" and "Activity traces",collaboration.It is obviously impractical to ask users to report their game time or other informations, so that users can provide email and grant relevant permissions when registering the platform account designed by us, so that we can obtain the relevant real-time information of users through the statistical function of the game platform.At the same time, we will need user authorization to obtain the related positioning function and the relevant permissions of the health software in the mobile phone, so as to make a comprehensive evaluation of the relevant information of the user, and then infer the possibility of the user's game addiction and the appropriate means to be used at this stage.
+
+### Gender-based Research
+Although both sexes suffer from so-called Internet gaming disorder, boys are almost twice as likely as girls. So it's not uncommon to hear parents complain, "My son is addicted to video games."The reason for this phenomenon is worth investigating.
+
+Paper [6] related materials mentioned a link between gaming disorder and higher levels of cognitive maladjustment in adolescent males. Maladaptive cognition refers to unhealthy thought patterns about self-expectations and beliefs. For example, boys in the study overestimated the rewards of the game and were reluctant to stop playing if they did not complete certain game tasks.
+
+ther studies have suggested that sex differences in the brain may predict an increased risk of video game addiction in male adolescents. The MRI scans showed that the games appeared to create more activity related to desire in the brains of men, consistent with findings from studies of substance and gambling addiction. The scans also showed that men were more sensitive to rewards and less sensitive to losses than women, which may help explain their tendency to continue playing for a long time.
+
+In addition, teenage boys are more likely to resort to maladaptive coping mechanisms when struggling with mental health problems. Studies have shown that men feel more shame about experiencing mental health symptoms and internalize the idea that men should not appear weak or vulnerable. As a result, they are less inclined to seek help or talk about their feelings.
+
+# references
+1. Daria J Kuss (2014) Internet gaming addiction: current perspectives, Psychology Research and Behavior Management, 6:, 125-137, DOI: [10.2147/PRBM.S39476](https://doi.org/10.2147/PRBM.S39476)
+2. Alexandra Maftei & Loredana R. Diaconu-Gherasim (2023) The road to addiction (might be) paved with good intentions: motives for social media use and psychological distress among early adolescents, Journal of Children and Media, DOI: [10.1080/17482798.2023.2255304](https://doi.org/10.1080/17482798.2023.2255304)
+3. Hsuan Hsuan Chang (2023) Subjective well-being and its impact on online game addiction, World Leisure Journal, DOI: [10.1080/16078055.2023.2204676](https://doi.org/10.1080/16078055.2023.2204676)
+4. Kimberly Young (2009) Understanding Online Gaming Addiction and Treatment Issues for Adolescents, The American Journal of Family Therapy, 37:5, 355-372, DOI: [10.1080/01926180902942191](https://doi.org/10.1080/01926180902942191)
+5. Zhengchuan Xu, Ofir Turel & Yufei Yuan (2012) Online game addiction among adolescents: motivation and prevention factors, European Journal of Information Systems, 21:3, 321-340, DOI: [10.1057/ejis.2011.56](https://doi.org/10.1057/ejis.2011.56)
+6. Ekinci, N. E., Ustun, U. D., & Ozer, O. (2016). An Investigation of the Relationship between Digital Game Addiction, Gender and Regular Sport Participation. Journal of Education Culture and Society, 7(2), 298–303. https://doi.org/10.15503/jecs20162.298.303
