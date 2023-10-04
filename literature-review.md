@@ -16,7 +16,7 @@ However, there are other criteria for determining teens' Internet addiction. Acc
 
 It can be seen that the particularity of game addiction makes it difficult to be judged, which contains too many subjective factors. When the person has the possibility of hiding the truth, and when his game addiction is too high and his symptoms are obvious, it is obviously ineffective to use means to control it. Age and the particularity of adolescents lead to the current main prevention methods only to set time limits according to age or hard management by parents. However, many examples and parts of the paper [5] can prove that these methods cannot guarantee to solve this problem. Therefore, we will sort out part of the literature in this paper and propose the feasibility of a new processing method: the third-party platform of linked accounts
 
-# paper research
+# paper research(research gap and Inspiration)
 ### Measure the level of gaming addiction
 In several referenced papers, it is mentioned that game addiction needs to be measured by specific degree, and most teenagers who play video games for a long time have a certain degree of game addiction.It is worth mentioning that there is another perspective in the paper(Subjective well-being and its impact on online game addiction ):"Online games usually have neutral effects, and the degree of addiction should be measured not only by the investment of time or money, but also by the impact on the individual's physical and mental health; Moreover, the key factor is whether these effects are mainly positive or negative."
 
@@ -30,6 +30,22 @@ Paper [6] related materials mentioned a link between gaming disorder and higher 
 ther studies have suggested that sex differences in the brain may predict an increased risk of video game addiction in male adolescents. The MRI scans showed that the games appeared to create more activity related to desire in the brains of men, consistent with findings from studies of substance and gambling addiction. The scans also showed that men were more sensitive to rewards and less sensitive to losses than women, which may help explain their tendency to continue playing for a long time.
 
 In addition, teenage boys are more likely to resort to maladaptive coping mechanisms when struggling with mental health problems. Studies have shown that men feel more shame about experiencing mental health symptoms and internalize the idea that men should not appear weak or vulnerable. As a result, they are less inclined to seek help or talk about their feelings.
+
+Therefore, we will pay attention to the user's task completion in the game to rate their game addiction (this will use "activity traces" related).
+
+### treatment and prevention
+In paper[4] the treatment measures for adolescent game addiction are explained in detail.According to the design requirements of our "social and mobile" and the related content of other papers, we have sorted out two main methods at present.
+1. Set Limits on Play Time
+> Setting limits will help control play time, and software can be used to help monitor and control their use.This is the current mainstream approach, whether it is the health game system set up by some game companies (such as Tencent) or the electronic device control that most parents will adopt is a derivative of this approach.Such measures do effectively limit gaming time and prevent gaming addiction.
+
+> However, adolescence is a time of experimenting with new freedoms, Internet and gaming use is a normal part of growing up, and many factors vary from person to person, making it difficult to establish a clear time limit. Depending on the specific psychological conditions of adolescents (such as rebellious psychology), this approach sometimes does not produce the desired effect or even can backfire.In paper [5] ,it is mentioned that resource constraints and persuasion were not very effective .Dissuasion and recourse restrictions were positively associated with online game playing and addiction. It is therefore possible that such prevention/harm reduction strategies are often employed only after high levels of game playing and addiction are observed.
+
+2. Reduce or meet needs
+> According to papers, social deficiencies expressed as need for relationship and escapism are important drivers of excessive online game playing and addiction,from a "social" perspective, methods for reducing or meet these needs should be devised. According to paper [6], if games provide a more engaging, exciting, and supportive environment than reality, adolescents will continue to be drawn to games to meet unmet needs. Once these needs are met, the game becomes less important.
+
+> Although this method has been mentioned in many papers and the needs of adolescents have been described, we still need to judge the needs of the target population for each need, such as peer friendship, sense of achievement, and family relationship. and what needs can be appropriately met or reduced through "social and mobile" related approaches still need to be considered
+
+Based on the above content, we decided to use certain methods to measure the degree of game addiction of users. When the degree of game addiction is mild, we used method 2 according to the corresponding factors obtained in the analysis with corresponding components. As the degree of game addiction deepenes, we used method 1 corresponding to severity to reduce the damage.
 
 # references
 1. Daria J Kuss (2014) Internet gaming addiction: current perspectives, Psychology Research and Behavior Management, 6:, 125-137, DOI: [10.2147/PRBM.S39476](https://doi.org/10.2147/PRBM.S39476)
