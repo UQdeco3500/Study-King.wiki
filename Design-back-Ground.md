@@ -16,7 +16,7 @@ Every user will have a unique account and password.
 Access to a personal database with at least three weeks of data for a minimum of three users.
 ## 2. Addiction Calculation System
 
-* A weekly addiction score (A) will be calculated based on various parameters.
+* A weekly addiction score will be calculated based on various parameters.
 * The score will determine the user's addiction level, ranging from normal to severe.
 ## 3. Data Interface
 
