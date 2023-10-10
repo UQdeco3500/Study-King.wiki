@@ -16,8 +16,8 @@ Every user will have a unique account and password.
 Access to a personal database with at least three weeks of data for a minimum of three users.
 ## 2. Addiction Calculation System
 
-A weekly addiction score (A) will be calculated based on various parameters.
-The score will determine the user's addiction level, ranging from normal to severe.
+* A weekly addiction score (A) will be calculated based on various parameters.
+* The score will determine the user's addiction level, ranging from normal to severe.
 ## 3. Data Interface
 
 * Users can view their weekly gaming duration in comparison to the average duration of all users.
@@ -42,7 +42,7 @@ The score will determine the user's addiction level, ranging from normal to seve
 * Feedback from family: Collaborating with parents and guardians for feedback.
 ## 7. Addiction Level System
 
-Users' addiction levels will be determined over a three-week period.
-At the highest addiction level, parents will be notified, and gaming time will be restricted.
+* Users' addiction levels will be determined over a three-week period.
+* At the highest addiction level, parents will be notified, and gaming time will be restricted.
 ## Conclusion
 Our design aims to provide a comprehensive solution to gaming addiction by not only monitoring users' gaming habits but also promoting healthy social interactions and collaborating with parents. By integrating various features and data points, we hope to offer users a balanced gaming experience while ensuring their overall well-being.
