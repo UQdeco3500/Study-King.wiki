@@ -17,7 +17,8 @@ Page 2: Displaying Game Information
 User 1:
 
 Evaluation: Information is presented clearly with a logical layout, making it easy to read.
-Feedback: It would be great to have a feature allowing users to customize the displayed information based on their preferences.
+Feedback: It would be great to have a feature allowing users to customize 
+the displayed information based on their preferences.
 User 2:
 
 Evaluation: Some game information seems incomplete, possibly due to data source issues.
@@ -26,7 +27,8 @@ User 3:
 
 Evaluation: Very interested in details like gameplay duration and friend intimacy levels,
 but wishes for more data visualization tools.
-Feedback: Consider adding charts or statistical features to provide users with a more visual understanding of their gaming habits.
+Feedback: Consider adding charts or statistical features to provide 
+users with a more visual understanding of their gaming habits.
 Page 3: Assessing Game Addiction and Recommending Solutions
 
 User 1:
@@ -37,9 +39,11 @@ and recommended solutions.
 User 2:
 
 Evaluation: Curious about the assessment algorithm and model, but no related information is provided on the page.
-Feedback: Consider adding an "About" or "Help" section explaining the principles behind the assessment algorithm and model.
+Feedback: Consider adding an "About" or "Help" section explaining 
+the principles behind the assessment algorithm and model.
 User 3:
 
 Evaluation: Some recommended solutions seem a bit too strict and might not suit all users.
-Feedback: Offering a wider range of solution options, taking into account the actual situations and needs of different users, 
+Feedback: Offering a wider range of solution options, 
+taking into account the actual situations and needs of different users, 
 is suggested.
