@@ -24,6 +24,7 @@ Location while gaming
 Assessing Game Addiction:
 
 The system calculates the user’s level of game addiction using an algorithm or evaluation model based on the collected information.
+
 Recommending Solutions:
 
 Depending on the user's level of game addiction, the system recommends corresponding solutions.
