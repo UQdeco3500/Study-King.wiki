@@ -14,5 +14,29 @@ The results did not match expectations, with about 60% of participants who were 
 We have to consider the impact of games on the social patterns of today's teenagers.Therefore, we changed the research method to interview.
 
 
-## interview
-Content sorting
+## interview（classic case）
+lion's head (screen name)：
+> I feel very constrained with my real friends, but with my online friends I feel freer and more able to say what I want. And friends in reality are often classmates, we may not have the same hobbies, the same topics.
+
+Qi Liu：
+> My friends in the game spend a lot more time with me than my friends in real life, where we usually eat and talk together, but in the game we can always fight side by side. I often recommend games to close friends and play together.
+
+Mios(screen name):
+> Now that everyone uses social media to make friends, it doesn't seem to matter whether they are offline friends or not. We spend so much time in the game, and the friends in the game spend a lot of time with us
+
+Zhen Lu：
+> There are so many things to get along with real friends, and there is only one thing to get along with game friends: sometimes they ask us to play together and it is hard to say no
+
+Xiaolong Wei（High gaming addiction）：
+> I really need some game friends, and sometimes some people don't have time to play with me and I have to find others
+
+## Summary and improvement
+Nowadays, the social structure of teenagers has changed, which is mainly online, and games have become the main social mode of the target group. As a result, the way we recommend offline friends needs to change. What we need to do is develop the "game friends" relationship into "online friends" and then develop their offline relationship to a certain extent. Although most interviewees would prefer to find online friends, they all expressed a desire to meet those friends offline and develop deeper relationships.
+
+One extra note: Some teens add gaming friends frequently, not because they have a social need but because their existing friends can't meet their need to spend too much time with them. The social ability of teenagers is limited, but we have to consider the special situation of adding a large number of friends, so how this point is included in the measurement of game addiction needs to be optimized algorithm
+
+## function:
+We have to recommend friends to them. Because gaming addicts influence others, we encourage socially-oriented friendships while focusing on developing their real-life friendships.We give priority to promoting friends who are in the same city and have low game addiction
+location-aware will be used
+
+Two users have a friend relationship, and the location of the city and region will be the same as their distance, very close will be notified, develop their offline relationship
