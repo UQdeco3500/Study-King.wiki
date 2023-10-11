@@ -1,3 +1,22 @@
+# User Testing Procedure:
+## 1. Login Process:
+Upon arrival, testers were asked to log into the prototype app. This allowed us to observe any challenges or confusions they might face during the login process.
+
+## 2. Dashboard Exploration:
+Once logged in, testers were directed to the main dashboard. They were given a brief overview of its features and functionalities.
+
+## 3. Guided Scenarios:
+To ensure comprehensive feedback, testers were provided with specific tasks to perform on the dashboard:
+
+"Check your gaming time for this week."
+"Compare your gaming habits to the average user."
+"Set a gaming time limit for the upcoming week."
+## 4. Feedback Session:
+
+After completing the tasks, testers were asked about their experience, any difficulties they faced, and suggestions for improvement.
+
+This streamlined approach ensured that we gathered focused feedback on the most crucial aspects of the prototype.
+
 # User Testing Dialogue
 ## Tester 1:
 
