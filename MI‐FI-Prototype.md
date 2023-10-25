@@ -31,9 +31,7 @@ Depending on the user's level of game addiction, the system recommends correspon
 If the addiction level is low, proactive solutions might be recommended, such as reminding users to take breaks or setting gameplay time limits.
 If the addiction level is high, compulsory solutions might be recommended, such as restricting gaming time or suggesting participation in de-addiction programs.
 
-Certainly! Here's a structured testing process based on the medium-fidelity content you provided:
-
-Login Page Testing:
+**Login Page Testing:**
 
 Upon arrival, testers will first encounter the login page. We will observe if they face any difficulties or confusions when inputting their username and password.
 Check the clarity and usability of any error messages, such as "Incorrect Password" or "Username Not Found".
