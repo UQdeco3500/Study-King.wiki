@@ -1,5 +1,9 @@
 Created by Zhangjunchong
 Interview 4:
+Summary：
+Two adolescents shared about their gaming habits. Respondent D, a 17-year-old girl, plays an average of 2-3 hours of games per day, preferring adventure, puzzle, and social simulation games. She felt that gaming interfered with her time management and sometimes resulted in her not having enough time to complete her homework. Her mother wants her to focus more on her academics, but her friends are also gamers, so they often play together. For programs that help teens control their gaming time, she suggests that there should be reminders to take breaks and tracking of gaming and study time. And Respondent E, a 13-year-old boy, also plays games for 2-3 hours a day, but longer on weekends. Sometimes, when he is addicted to a new game, he may forget to do his homework. His mother is concerned that he may be addicted, so she reminds him from time to time to control his time. The features of the program he suggested included a break timer, a daily maximum game time setting, and a parental monitoring function. Both interviewees emphasized the importance of reminders to take breaks and the need to manage and monitor gaming time effectively.
+
+Interview：
 
 Interviewer: Hello, please tell me your gender and age.
 
