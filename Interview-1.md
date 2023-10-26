@@ -59,3 +59,6 @@ Interview 3:
  Interviewer: What kind of tools or programs would you like to help control your gaming time?
  Respondent C: I think a program that adjusts the game's brightness or volume based on how long I've been playing would be great. It would remind me to take breaks. Another feature that tracks my daily gaming time would also be helpful, so I know how long I've been playing.
 
+## Summary
+
+Three teenagers spend 1-5 hours gaming daily, impacting their studies and health. Parents express concern over their gaming habits. They desire tools for time management, such as reminders, brightness adjustments, and parental monitoring.
