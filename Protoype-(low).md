@@ -9,3 +9,6 @@ dashboard page
 ![9a5f30286647fc64f19169437ae226a](https://github.com/deco3500studyking/studyking/assets/143623364/48142ba8-68a3-4d2b-a2cd-91b95649c622)
 location page
 ![e6a7b0388cd8c94a3901a5aeb9d4314](https://github.com/deco3500studyking/studyking/assets/143623364/3ec098b4-4063-4023-8db3-490f8c5d3ed7)
+
+
+Based on user testing, we found that charts are an intuitive way to represent data, so we will continue to retain them.
